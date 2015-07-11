@@ -1,0 +1,7 @@
+## Have you created something cool using ChatterBot?
+Please add your creation to this list.
+
+|        Project name        |        Description        |
+|----------------------------|---------------------------|
+|[Salvius the Robot](https://github.com/gunthercox/salvius)|A humanoid robot.|
+|[Zuluhotel](http://zuluhotel3.com)|A mmorpg shard emulation game.|
