@@ -3,10 +3,10 @@
 from chatterbot import ChatBot
 chatbot = ChatBot("Ron Obvious")
 ```
-**Note:** *The `ChatBot` requires that a name is specified for the bot.
+**Note:** The only required parameter for the `ChatBot` is a name. This can be any anything you want.
 
 ## Training
-After creating a new chatterbot instance it is also possible to train the bot. Training is a good way to ensure that the bot starts off with knowledge about specific responses. The current training method takes a list of statements that represent a conversation.
+After creating a new ChatterBot instance it is also possible to train the bot. Training is a good way to ensure that the bot starts off with knowledge about specific responses. The current training method takes a list of statements that represent a conversation.
 
 **Note:** Training is not required but it is recommended.
 
