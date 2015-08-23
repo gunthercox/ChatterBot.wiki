@@ -31,14 +31,13 @@ response = chatbot.get_response("Good morning!")
 print(response)
 ```
 
-## Logging
+## Read only mode
 
-Your ChatterBot will learn based on each new input statement it recieves.
-If you do not want your bot to learn, set `logging=False` when initializing the
-bot.
+Your ChatterBot will learn based on each new input statement it receives.
+If you want to disable this learning feature after your bot has been trained, you can set `read_only=True` as a parameter when initializing the bot.
 
 ```
-chatbot = ChatBot("Johnny Five", logging=False)
+chatbot = ChatBot("Johnny Five", read_only=True)
 ```
 
 # Adapters
@@ -90,7 +89,7 @@ terminal.
 
 ## Logic adapters
 
-Logic adapters determine how ChatterBot selects responces to input statements.
+Logic adapters determine how ChatterBot selects responses to input statements.
 
 ### `ClosestMatchAdapter`
 
