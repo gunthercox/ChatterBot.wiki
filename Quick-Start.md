@@ -73,6 +73,16 @@ The JSON Database adapter requires an additional parameter (`database`) to be
 passed to the ChatterBot constructor. This storage adapter uses a local file
 database so this parameter is needed to specify the location of the file.
 
+### `MongoDatabaseAdapter`
+
+```
+"chatterbot.adapters.storage.MongoDatabaseAdapter"
+```
+
+The MongoDB Database adapter requires an additional parameter (`database`) to be
+passed to the ChatterBot constructor. This value will be the name of the database
+you choose to connect to.
+
 ## IO adapters
 
 IO adapters allow ChatterBot to communicate through various interfaces. The
