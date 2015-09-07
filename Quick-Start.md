@@ -42,9 +42,6 @@ chatbot = ChatBot("Johnny Five", read_only=True)
 
 # Adapters
 
-ChatterBot uses adapters to handle three types of operations. All adapters for
-ChatterBot fall into one of three categories: **storage**, **io**, and **logic**.
-
 By default, ChatterBot uses the `JsonDatabaseAdapter` adapter for storage,
 the `ClosestMatchAdapter` for logic, and the `TerminalAdapter` for IO.
 
@@ -58,31 +55,8 @@ bot = ChatBot("My ChatterBot",
     database="../database.db")
 ```
 
-## Storage adapters
-
-Storage adapters allow ChatterBot to connect to connect to any type of storage
-backend.
-
-### `JsonDatabaseAdapter`
-
-```
-"chatterbot.adapters.storage.JsonDatabaseAdapter"
-```
-
-The JSON Database adapter requires an additional parameter (`database`) to be
-passed to the ChatterBot constructor. This storage adapter uses a local file
-database so this parameter is needed to specify the location of the file.
-
-### `MongoDatabaseAdapter`
-
-```
-"chatterbot.adapters.storage.MongoDatabaseAdapter"
-```
-
-The MongoDB Database adapter requires an additional parameter (`database`) to be
-passed to the ChatterBot constructor. This value will be the name of the database
-you choose to connect to.
-
+## Adapters
+ChatterBot uses adapter modules to control the behavior of specific types of tasks. There are three distinct types of adapters that ChatterBot uses, these are [storage adapters](#storage-adapters), IO adapters, and logic adapters.
 ## IO adapters
 
 IO adapters allow ChatterBot to communicate through various interfaces. The
