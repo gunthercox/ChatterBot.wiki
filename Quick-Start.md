@@ -41,14 +41,24 @@ chatbot = ChatBot("Johnny Five", read_only=True)
 ```
 
 ## Adapters
-ChatterBot uses adapter modules to control the behavior of specific types of tasks. There are three distinct types of adapters that ChatterBot uses, these are [storage adapters](#storage-adapters), IO adapters, and logic adapters.
 
+ChatterBot uses adapter modules to control the behavior of specific types of tasks. There are three distinct types of adapters that ChatterBot uses, these are storage adapters, IO adapters, and logic adapters.
+
+**Storage adapters** provide an interface for ChatterBot to connect to various storage systems such as MongoDB or local file storage.
+
+**IO adapters** prove methods that allow ChatterBot to get input from a defined data source and return a response as output.
+
+**Logic adapters** define the logic that ChatterBot uses to respond to input it receives.
+
+Read more about the various adapters that are available.
 - [Storage adapters](https://github.com/gunthercox/ChatterBot/wiki/Storage-adapters)
+- [IO adapters](https://github.com/gunthercox/ChatterBot/wiki/IO-adapters)
+- [Logic adapters](https://github.com/gunthercox/ChatterBot/wiki/Logic-adapters)
 
 By default, ChatterBot uses the `JsonDatabaseAdapter` adapter for storage,
 the `ClosestMatchAdapter` for logic, and the `TerminalAdapter` for IO.
 
-Each adapter can be set by passing in the dot-notated import path to the constructor.
+Each adapter can be set by passing in the dot-notated import path to the constructor as shown.
 
 ```
 bot = ChatBot("My ChatterBot",
@@ -57,28 +67,6 @@ bot = ChatBot("My ChatterBot",
     io_adapter="chatterbot.adapters.io.TerminalAdapter",
     database="../database.db")
 ```
-
-## IO adapters
-
-IO adapters allow ChatterBot to communicate through various interfaces. The
-default io adapter uses the terminal to communicate with the user.
-
-### `TerminalAdapter`
-
-```
-"chatterbot.adapters.io.TerminalAdapter"
-```
-
-The terminal adapter allows the ChatterBot to communicate with you through your terminal.
-
-### `JsonAdapter`
-
-```
-"chatterbot.adapters.io.JsonAdapter"
-```
-
-The json adapter allow ChatterBot to serialize and deserialize data in json format.
-This is particularly useful when working with web based APIs which represent data in this format.
 
 ## Logic adapters
 
