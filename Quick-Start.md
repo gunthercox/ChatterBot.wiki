@@ -40,7 +40,8 @@ If you want to disable this learning feature after your bot has been trained, yo
 chatbot = ChatBot("Johnny Five", read_only=True)
 ```
 
-# Adapters
+## Adapters
+ChatterBot uses adapter modules to control the behavior of specific types of tasks. There are three distinct types of adapters that ChatterBot uses, these are [storage adapters](#storage-adapters), IO adapters, and logic adapters.
 
 - [Storage adapters](https://github.com/gunthercox/ChatterBot/wiki/Storage-adapters)
 
@@ -57,8 +58,6 @@ bot = ChatBot("My ChatterBot",
     database="../database.db")
 ```
 
-## Adapters
-ChatterBot uses adapter modules to control the behavior of specific types of tasks. There are three distinct types of adapters that ChatterBot uses, these are [storage adapters](#storage-adapters), IO adapters, and logic adapters.
 ## IO adapters
 
 IO adapters allow ChatterBot to communicate through various interfaces. The
