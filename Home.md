@@ -63,9 +63,11 @@ the `ClosestMatchAdapter` for logic, and the `TerminalAdapter` for IO.
 Each adapter can be set by passing in the dot-notated import path to the constructor as shown.
 
 ```
-bot = ChatBot("My ChatterBot",
+bot = ChatBot(
+    "My ChatterBot",
     storage_adapter="chatterbot.adapters.storage.JsonDatabaseAdapter",
     logic_adapter="chatterbot.adapters.logic.ClosestMatchAdapter",
     io_adapter="chatterbot.adapters.io.TerminalAdapter",
-    database="../database.db")
+    database="../database.db"
+)
 ```
