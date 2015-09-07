@@ -1,7 +1,3 @@
-ChatterBot uses adapter modules to control the behavior of specific types of tasks. There are three distinct types of adapters that ChatterBot uses, these are [storage adapters](#storage-adapters), IO adapters, and logic adapters.
-
-## Storage adapters
-
 Storage adapters provide an interface that allows ChatterBot to connect to different storage backends.
 
 ### `JsonDatabaseAdapter`
