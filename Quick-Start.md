@@ -42,6 +42,8 @@ chatbot = ChatBot("Johnny Five", read_only=True)
 
 # Adapters
 
+- [Storage adapters](https://github.com/gunthercox/ChatterBot/wiki/Storage-adapters)
+
 By default, ChatterBot uses the `JsonDatabaseAdapter` adapter for storage,
 the `ClosestMatchAdapter` for logic, and the `TerminalAdapter` for IO.
 
