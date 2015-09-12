@@ -1,4 +1,4 @@
-Logic adapters determine how ChatterBot selects responses to input statements.
+Logic adapters determine the logic for how ChatterBot selects a responses to a given input statement.
 
 ### `ClosestMatchAdapter`
 
