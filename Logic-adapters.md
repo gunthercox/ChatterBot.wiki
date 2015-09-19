@@ -1,5 +1,13 @@
 Logic adapters determine the logic for how ChatterBot selects a responses to a given input statement.
 
+The logic adapter that your bot uses can be specified by setting the `logic_adapter` parameter to the import path of the logic adapter you want to use. 
+```
+chatbot = ChatBot(
+    "My ChatterBot",
+    logic_adapter="chatterbot.adapters.logic.ClosestMatchAdapter",
+    database="../database.db"
+)
+```
 ### `ClosestMatchAdapter`
 
 ```
