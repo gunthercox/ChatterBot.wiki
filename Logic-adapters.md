@@ -8,6 +8,7 @@ chatbot = ChatBot(
     database="../database.db"
 )
 ```
+
 ### `ClosestMatchAdapter`
 
 ```
