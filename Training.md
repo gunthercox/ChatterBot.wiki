@@ -11,6 +11,14 @@ chatterbot.train(
 )
 ```
 
+It is also possible to import larger sets of corpora at once. For example, if you wish to train your chat bot based on the entire English corpus, then you would simply specify it.
+
+```
+chatterbot.train(
+    "chatterbot.corpus.english"
+)
+```
+
 ## Training via list data
 
 For the training, process, you will need to pass in a list of statements where the order of each statement is based on it's placement in a given conversation.
