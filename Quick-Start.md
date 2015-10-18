@@ -1,5 +1,3 @@
-# Quick Start
-
 ## Create a new chat bot
 ```
 from chatterbot import ChatBot
