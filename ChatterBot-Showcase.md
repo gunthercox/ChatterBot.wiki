@@ -3,5 +3,5 @@ Please add your creation to this list.
 
 |        Project name        |        Description        |
 |----------------------------|---------------------------|
-|[Salvius the Robot](https://github.com/gunthercox/salvius)|A humanoid robot.|
+|[Salvius the Robot](https://github.com/gunthercox/salvius)|An open source humanoid robot.|
 |[Zuluhotel](http://zuluhotel3.com)|A mmorpg shard emulation game.|
