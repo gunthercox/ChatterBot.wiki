@@ -1,3 +1,4 @@
+![Chatterbot: Machine learning in Python](http://i.imgur.com/b3SCmGT.png)
 # Quick Start
 
 ## Create a new chat bot
