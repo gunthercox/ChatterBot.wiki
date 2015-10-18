@@ -4,8 +4,7 @@ The logic adapter that your bot uses can be specified by setting the `logic_adap
 ```python
 chatbot = ChatBot(
     "My ChatterBot",
-    logic_adapter="chatterbot.adapters.logic.ClosestMatchAdapter",
-    database="../database.db"
+    logic_adapter="chatterbot.adapters.logic.ClosestMatchAdapter"
 )
 ```
 
