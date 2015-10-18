@@ -4,8 +4,7 @@ The storage adapter that your bot uses can be specified by setting the `storage_
 ```python
 chatbot = ChatBot(
     "My ChatterBot",
-    storage_adapter="chatterbot.adapters.storage.JsonDatabaseAdapter",
-    database="../database.db"
+    storage_adapter="chatterbot.adapters.storage.JsonDatabaseAdapter"
 )
 ```
 
