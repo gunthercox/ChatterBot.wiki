@@ -4,8 +4,7 @@ The IO adapter that your bot uses can be specified by setting the `io_adapter` p
 ```python
 chatbot = ChatBot(
     "My ChatterBot",
-    io_adapter="chatterbot.adapters.io.TerminalAdapter",
-    database="../database.db"
+    io_adapter="chatterbot.adapters.io.TerminalAdapter"
 )
 ```
 
