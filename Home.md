@@ -1,10 +1,7 @@
 ![Chatterbot: Machine learning in Python](http://i.imgur.com/b3SCmGT.png)
 # About
 
-ChatterBot is a machine-learning based conversational dialog engine build in
-Python which makes it possible to generate responses based on collections of
-known conversations. The language independent design of ChatterBot allows it
-to be trained to speak any language.
+ChatterBot is a machine-learning based conversational dialog engine that makes it possible to generate responses based on collections of known conversations. The language independent design of ChatterBot allows it to be trained to speak any language. Additionally, the machine-learning nature of ChatterBot allows an agent instance to improve it's knowledge of possible responses as it interacts with humans and other sources of informative data.
 
 An example of typical input would be something like this:
 
