@@ -67,3 +67,5 @@ bot = ChatBot(
     database="../database.db"
 )
 ```
+
+## Next: [Quick Start Guide](https://github.com/gunthercox/ChatterBot/wiki/Quick-Start)
