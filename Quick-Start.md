@@ -1,5 +1,5 @@
 ## Create a new chat bot
-```
+```python
 from chatterbot import ChatBot
 chatbot = ChatBot("Ron Obvious")
 ```
@@ -10,7 +10,7 @@ After creating a new ChatterBot instance it is also possible to train the bot. T
 
 **Note:** Training is not required but it is recommended.
 
-```
+```python
 conversation = [
     "Hello",
     "Hi there!",
@@ -26,7 +26,7 @@ chatbot.train(conversation)
 
 ## Get a response
 
-```
+```python
 response = chatbot.get_response("Good morning!")
 print(response)
 ```
@@ -36,6 +36,6 @@ print(response)
 Your ChatterBot will learn based on each new input statement it receives.
 If you want to disable this learning feature after your bot has been trained, you can set `read_only=True` as a parameter when initializing the bot.
 
-```
+```python
 chatbot = ChatBot("Johnny Five", read_only=True)
 ```
