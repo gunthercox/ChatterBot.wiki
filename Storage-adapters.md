@@ -8,6 +8,9 @@ chatbot = ChatBot(
 )
 ```
 
+#### Read Only Mode
+If you instantiate your chatterbot with the parameter `read_only=True` then the database will not be altered when input is given to the chatterbot. The `read_only` parameter is set to false by default.
+
 ## Json Database Adapter
 
 ```python
