@@ -30,13 +30,11 @@ chatbot.train("chatterbot.corpus.english")
 chatbot.get_response("Hello, how are you today?")
 ```
 
-# Training data
+# Training
 
-Chatterbot comes with a data utility module that can be used to train chat bots.
-At the moment there is only English training data in this module. Contributions
-of additional training data or training data in other languages would be greatly
-appreciated. Take a look at the data files in the `chatterbot.corpus` directory
-if you are interested in contributing.
+ChatterBot comes with a data utility module that can be used to train chat bots.
+Lists of statements representing conversations can also be used for training.
+More information is available in the [training documentation](https://github.com/gunthercox/ChatterBot/wiki/Training).
 
 ## Adapters
 
