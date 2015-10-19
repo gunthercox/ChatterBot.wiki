@@ -30,3 +30,7 @@ database so this parameter is needed to specify the location of the file.
 The MongoDB Database adapter requires an additional parameter (`database`) to be
 passed to the ChatterBot constructor. This value will be the name of the database
 you choose to connect to.
+
+# Creating a new storage adapter
+
+It is fairly easy to write your own storage adapter to connect to just about any database or storage endpoint. To get started, you will need to create a new class that inherits from `StorageAdapter` which is located in `chatterbot.adapters.storage`. You will then need to implement the [interface established by that class](https://github.com/gunthercox/ChatterBot/blob/master/chatterbot/adapters/storage/storage.py).
