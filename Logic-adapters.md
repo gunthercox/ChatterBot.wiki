@@ -8,7 +8,7 @@ chatbot = ChatBot(
 )
 ```
 
-## Closest Match Adapter
+# Closest Match Adapter
 
 ```python
 "chatterbot.adapters.logic.ClosestMatchAdapter"
@@ -20,7 +20,7 @@ The `ClosestMatchAdapter` selects a response based on the closest know match to 
 
 The closest match algorithm determines the similarity between the input statement and a set of known statements. For example, there is a 65% similarity between the statements _"where is the post office?"_ and _"looking for the post office"_. The closest match algorithm selects the highest matching known statements and returns a response based on that selection.
 
-## Closest Meaning Adapter
+# Closest Meaning Adapter
 
 ```python
 "chatterbot.adapters.logic.ClosestMeaningAdapter"
