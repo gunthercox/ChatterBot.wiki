@@ -31,3 +31,27 @@ The `ClosestMeaningAdapter` selects a response based on how closely two statemen
 ### How it works
 
 The closest meaning algorithm uses the [wordnet](http://www.nltk.org/howto/wordnet.html) functionality of [nltk](www.nltk.org) to determine the similarity of two statements based on the path similarity between each token of each statement. This is essentially an evaluation of the closeness of synonyms. The statement that has the closest path similarity of synsets to the input statement is returned.
+
+# Creating a new logic adapter
+
+```python
+from chatterbot.adapters.logic import LogicAdapter
+
+class MyLogicAdapter(LogicAdapter):
+    def __init__(self, **kwargs):
+        """
+        The __init__ method is optional.
+        If you need to access any of the kwargs that were passed into
+        the ChatterBot constructor this is where you can do so.
+        (An API key might be an example of a parameter you would want to access here.)
+        """
+
+    def get(self, text, statement_list, current_conversation):
+        """
+        This method will receive the text of the input statement,
+        a list of known statements, and the context of the current conversation.
+
+        Establish custom response selection logic here.
+        """
+        return selected_statement
+```
