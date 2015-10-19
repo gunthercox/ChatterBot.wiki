@@ -11,7 +11,7 @@ chatbot = ChatBot(
 #### Read Only Mode
 If you instantiate your chatterbot with the parameter `read_only=True` then the database will not be altered when input is given to the chatterbot. The `read_only` parameter is set to false by default.
 
-## Json Database Adapter
+# Json Database Adapter
 
 ```python
 "chatterbot.adapters.storage.JsonDatabaseAdapter"
@@ -21,7 +21,7 @@ The JSON Database adapter requires an additional parameter (`database`) to be
 passed to the ChatterBot constructor. This storage adapter uses a local file
 database so this parameter is needed to specify the location of the file.
 
-## Mongo Database Adapter
+# Mongo Database Adapter
 
 ```python
 "chatterbot.adapters.storage.MongoDatabaseAdapter"
