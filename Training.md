@@ -11,6 +11,8 @@ chatterbot.train(
 )
 ```
 
+**It is also possible to load all data contained within the English corpus by using `chatterbot.corpus.english`.**
+
 ### Specifying corpus scope
 
 It is also possible to import larger sets of corpora at once. For example, if you wish to train your chat bot based on the entire English corpus, then you would simply specify it.
