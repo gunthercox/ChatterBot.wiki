@@ -32,6 +32,18 @@ The `ClosestMeaningAdapter` selects a response based on how closely two statemen
 
 The closest meaning algorithm uses the [wordnet](http://www.nltk.org/howto/wordnet.html) functionality of [nltk](www.nltk.org) to determine the similarity of two statements based on the path similarity between each token of each statement. This is essentially an evaluation of the closeness of synonyms. The statement that has the closest path similarity of synsets to the input statement is returned.
 
+# Closest SVO Adapter
+
+```python
+"chatterbot.adapters.logic.ClosestSVOAdapter"
+```
+
+The `ClosestSVOAdapter` identifies and selects a response based on how closely two statements' subject, verb, and object match.
+
+### How it works
+
+The closest SVO adapter algorithm uses regex4dummies' Toolkit() class to identify parts of the sentence. Once parts of the sentence have been identified, the algorithm compares the input to each response, finding the one with the closest matching subject-verb-object triplet.
+
 # Creating a new logic adapter
 
 ```python
