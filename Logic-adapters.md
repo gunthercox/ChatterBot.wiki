@@ -42,8 +42,8 @@ The `TimeLogicAdapter` identifies statements in which a question about the curre
 If a matching question is detected, then a response containing the current time is returned.
 
 **Example**
-> User: What time is it?
-> Bot: The current time is 4:45PM.
+> User: What time is it?  
+> Bot: The current time is 4:45PM.  
 
 # Mathematical Evaluation Adapter
 
@@ -55,8 +55,8 @@ The `EvaluateMathematically` logic adapter checks a given statement to see if it
 This adapter is able to handle any combination of word and numeric operators.
 
 **Example**
-> User: What is four plus four?
-> Bot: (4 + 4) = 8
+> User: What is four plus four?  
+> Bot: (4 + 4) = 8  
 
 # Creating a new logic adapter
 
@@ -72,11 +72,9 @@ class MyLogicAdapter(LogicAdapter):
         (An API key might be an example of a parameter you would want to access here.)
         """
 
-    def get(self, text, statement_list, current_conversation):
+    def process(self, statement):
         """
-        This method will receive the text of the input statement,
-        a list of known statements, and the context of the current conversation.
-
+        This method will receive the input statement.
         Establish custom response selection logic here.
         """
         return selected_statement
