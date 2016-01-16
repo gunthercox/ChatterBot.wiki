@@ -8,6 +8,25 @@ chatbot = ChatBot(
 )
 ```
 
+# Using Multiple Logic Adapters
+
+It is possible to enter any number of logic adapters for your bot to use.
+If multiple adapters are used, then the bot will return the response with
+the highest calculated confidence value. If multiple adapters return the
+same confidence, then the adapter that is entered into the list first will
+take priority.
+
+```python
+bot = ChatBot(
+    "My ChatterBot",
+    logic_adapters=[
+        "chatterbot.adapters.logic.EvaluateMathematically",
+        "chatterbot.adapters.logic.TimeLogicAdapter",
+        chatterbot.adapters.logic.ClosestMatchAdapter
+    ]
+)
+```
+
 # Closest Match Adapter
 
 ```python
