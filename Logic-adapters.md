@@ -16,6 +16,8 @@ the highest calculated confidence value. If multiple adapters return the
 same confidence, then the adapter that is entered into the list first will
 take priority.
 
+Note the change of parameter from `logic_adapter` to `logic_adapters`.
+
 ```python
 bot = ChatBot(
     "My ChatterBot",
