@@ -72,6 +72,16 @@ class MyLogicAdapter(LogicAdapter):
         (An API key might be an example of a parameter you would want to access here.)
         """
 
+    def can_process(self, statement):
+        """
+        This is a preliminary method that can be used to check the input statement
+        to see if a value can possibly be returned when it is evaluated using the
+        adapter's process method.
+
+        This method returns true by default.
+        """
+        return True
+
     def process(self, statement):
         """
         This method will receive the input statement.
