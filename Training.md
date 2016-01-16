@@ -25,7 +25,7 @@ chatterbot.train(
 
 Corpus data is user contributed, but it is also not difficult to create one if you are familiar with the language (Since each corpus is just a sample of various input statements and their responses for the bot to train itself with).
 
-To explore what languages and sets of corpora are available, check out the [chatterbot/corpus/data](https://github.com/gunthercox/ChatterBot/tree/master/chatterbot/corpus/data) directory in the repository.
+To explore what languages and sets of corpora are available, check out the [chatterbot/corpus/data](https://github.com/gunthercox/ChatterBot/tree/master/chatterbot/corpus) directory in the repository.
 
 If you are interested in contributing a new language corpus, or adding a module to an existing language, please create a pull request. Contributions are welcomed!
 
