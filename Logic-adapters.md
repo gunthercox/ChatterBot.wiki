@@ -32,17 +32,31 @@ The `ClosestMeaningAdapter` selects a response based on how closely two statemen
 
 The closest meaning algorithm uses the [wordnet](http://www.nltk.org/howto/wordnet.html) functionality of [nltk](www.nltk.org) to determine the similarity of two statements based on the path similarity between each token of each statement. This is essentially an evaluation of the closeness of synonyms. The statement that has the closest path similarity of synsets to the input statement is returned.
 
-# Closest SVO Adapter
+# Time Logic Adapter
 
 ```python
-"chatterbot.adapters.logic.ClosestSVOAdapter"
+"chatterbot.adapters.logic.TimeLogicAdapter"
 ```
 
-The `ClosestSVOAdapter` identifies and selects a response based on how closely two statements' subject, verb, and object match.
+The `TimeLogicAdapter` identifies statements in which a question about the current time is asked.
+If a matching question is detected, then a response containing the current time is returned.
 
-### How it works
+**Example**
+> User: What time is it?
+> Bot: The current time is 4:45PM.
 
-The closest SVO adapter algorithm uses regex4dummies' Toolkit() class to identify parts of the sentence. Once parts of the sentence have been identified, the algorithm compares the input to each response, finding the one with the closest matching subject-verb-object triplet.
+# Mathematical Evaluation Adapter
+
+```python
+"chatterbot.adapters.logic.EvaluateMathematically"
+```
+
+The `EvaluateMathematically` logic adapter checks a given statement to see if it contains a mathematical expression that can be evaluated. If one exists, then it returns a response containing the result.
+This adapter is able to handle any combination of word and numeric operators.
+
+**Example**
+> User: What is four plus four?
+> Bot: (4 + 4) = 8
 
 # Creating a new logic adapter
 
