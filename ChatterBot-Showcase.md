@@ -5,3 +5,4 @@ Please add your creation to this list.
 |----------------------------|---------------------------|
 |[Salvius the Robot](https://github.com/gunthercox/salvius)|An open source humanoid robot.|
 |[Zuluhotel](http://zuluhotel3.com)|A mmorpg shard emulation game.|
+|[SAAI](https://github.com/Cyber-Shadow/SAAI)| Experimental Conversation and Personal Assistant| 
