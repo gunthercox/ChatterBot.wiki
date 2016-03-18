@@ -3,6 +3,7 @@ Please add your creation to this list.
 
 |        Project name        |        Description        |
 |----------------------------|---------------------------|
-|[Salvius the Robot](https://github.com/gunthercox/salvius)|An open source humanoid robot.|
-|[Zuluhotel](http://zuluhotel3.com)|A mmorpg shard emulation game.|
-|[SAAI](https://github.com/Cyber-Shadow/SAAI)| Experimental Conversation Bot and Personal Assistant| 
+|[Salvius the Robot](https://github.com/gunthercox/salvius)|An open source humanoid robot|
+|[Zuluhotel](http://zuluhotel3.com)|A mmorpg shard emulation game|
+|[SAAI](https://github.com/Cyber-Shadow/SAAI)|Experimental Conversation Bot and Personal Assistant|
+|[chatterbot-voice](https://github.com/gunthercox/chatterbot-voice)|A speech recognition and synthesis adapter for ChatterBot|
