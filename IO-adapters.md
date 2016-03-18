@@ -54,6 +54,10 @@ This is a basic adapter that reads a user's input from the terminal, and returns
 
 It should be possible to create an IO adapter to allow your chat bot to interact with the world through nearly any endpoint.
 
+# Speech recognition and speech synthesis
+
+Check out the `[chatterbot-voice](https://github.com/gunthercox/chatterbot-voice)` module for more information.
+
 ```
 from chatterbot.adapters.io import IOAdapter
 
