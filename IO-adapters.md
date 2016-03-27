@@ -50,14 +50,13 @@ This is particularly useful when working with web based APIs which represent dat
 
 This is a basic adapter that reads a user's input from the terminal, and returns the text value of the chat bot's response.
 
-# Creating a new IO adapter
-
-It should be possible to create an IO adapter to allow your chat bot to interact with the world through nearly any endpoint.
-
 # Speech recognition and speech synthesis
 
 Check out the [`chatterbot-voice`](https://github.com/gunthercox/chatterbot-voice) module for more information.
 
+# Creating a new IO adapter
+
+It should be possible to create an IO adapter to allow your chat bot to interact with the world through nearly any endpoint.
 ```
 from chatterbot.adapters.io import IOAdapter
 
