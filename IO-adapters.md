@@ -52,7 +52,7 @@ This is a basic adapter that reads a user's input from the terminal, and returns
 
 # Speech recognition and speech synthesis
 
-Check out the [`chatterbot-voice`](https://github.com/gunthercox/chatterbot-voice) module for more information.
+Check out the [`chatterbot-voice`](https://github.com/gunthercox/chatterbot-voice) module for more information on how to make your chat bot interact verbally with others.
 
 # Creating a new IO adapter
 
