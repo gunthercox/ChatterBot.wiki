@@ -7,3 +7,4 @@ Please add your creation to this list.
 |[Zuluhotel](http://zuluhotel3.com)|A mmorpg shard emulation game|
 |[SAAI](https://github.com/Cyber-Shadow/SAAI)|Experimental Conversation Bot and Personal Assistant|
 |[chatterbot-voice](https://github.com/gunthercox/chatterbot-voice)|A speech recognition and synthesis adapter for ChatterBot|
+|Swissbot|Yet another Kik chatbot|
