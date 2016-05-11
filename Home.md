@@ -33,31 +33,4 @@ ChatterBot comes with a data utility module that can be used to train chat bots.
 Lists of statements representing conversations can also be used for training.
 More information is available in the [training documentation](https://github.com/gunthercox/ChatterBot/wiki/Training).
 
-# Adapters
-
-ChatterBot uses adapter modules to control the behavior of specific types of tasks. There are three distinct types of adapters that ChatterBot uses, these are storage adapters, IO adapters, and logic adapters.
-
-|  Adapter Type  |  Description  |
-|---|---|
-| [Storage Adapters](https://github.com/gunthercox/ChatterBot/wiki/Storage-adapters) | Provide an interface for ChatterBot to connect to various storage systems such as MongoDB or local file storage. |
-| [IO Adapters](https://github.com/gunthercox/ChatterBot/wiki/IO-adapters) | Provide methods that allow ChatterBot to get input from a defined data source and return a response as output. |
-| [Logic Adapters](https://github.com/gunthercox/ChatterBot/wiki/Logic-adapters) | Define the logic that ChatterBot uses to respond to input it receives. |
-
-## Adapter defaults
-
-By default, ChatterBot uses the `JsonDatabaseAdapter` adapter for storage,
-the `ClosestMatchAdapter` for logic, and the `TerminalAdapter` for IO.
-
-Each adapter can be set by passing in the dot-notated import path to the constructor as shown.
-
-```python
-bot = ChatBot(
-    "My ChatterBot",
-    storage_adapter="chatterbot.adapters.storage.JsonDatabaseAdapter",
-    logic_adapter="chatterbot.adapters.logic.ClosestMatchAdapter",
-    io_adapter="chatterbot.adapters.io.TerminalAdapter",
-    database="../database.db"
-)
-```
-
 ## Next: [Quick Start Guide](https://github.com/gunthercox/ChatterBot/wiki/Quick-Start)
