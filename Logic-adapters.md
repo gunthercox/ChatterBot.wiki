@@ -67,36 +67,4 @@ This adapter is able to handle any combination of word and numeric operators.
 
 **Example**
 > User: What is four plus four?  
-> Bot: (4 + 4) = 8  
-
-# Creating a new logic adapter
-
-```python
-from chatterbot.adapters.logic import LogicAdapter
-
-class MyLogicAdapter(LogicAdapter):
-    def __init__(self, **kwargs):
-        """
-        The __init__ method is optional.
-        If you need to access any of the kwargs that were passed into
-        the ChatterBot constructor this is where you can do so.
-        (An API key might be an example of a parameter you would want to access here.)
-        """
-
-    def can_process(self, statement):
-        """
-        This is a preliminary method that can be used to check the input statement
-        to see if a value can possibly be returned when it is evaluated using the
-        adapter's process method.
-
-        This method returns true by default.
-        """
-        return True
-
-    def process(self, statement):
-        """
-        This method will receive the input statement.
-        Establish custom response selection logic here.
-        """
-        return selected_statement
-```
+> Bot: (4 + 4) = 8
