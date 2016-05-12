@@ -1,13 +1,3 @@
-Logic adapters determine the logic for how ChatterBot selects a responses to a given input statement.
-
-The logic adapter that your bot uses can be specified by setting the `logic_adapter` parameter to the import path of the logic adapter you want to use. 
-```python
-chatbot = ChatBot(
-    "My ChatterBot",
-    logic_adapter="chatterbot.adapters.logic.ClosestMatchAdapter"
-)
-```
-
 # Using Multiple Logic Adapters
 
 It is possible to enter any number of logic adapters for your bot to use.
