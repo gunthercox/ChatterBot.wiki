@@ -31,6 +31,6 @@ chatbot.get_response("Hello, how are you today?")
 
 ChatterBot comes with a data utility module that can be used to train chat bots.
 Lists of statements representing conversations can also be used for training.
-More information is available in the [training documentation](https://github.com/gunthercox/ChatterBot/wiki/Training).
+More information is available in the [training documentation](http://chatterbot.readthedocs.io/en/latest/training.html).
 
 ## Next: [Quick Start Guide](https://github.com/gunthercox/ChatterBot/wiki/Quick-Start)
