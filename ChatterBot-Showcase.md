@@ -10,3 +10,4 @@ Please add your creation to this list.
 |[chatterbot-weather](https://github.com/gunthercox/chatterbot-weather)|A weather logic adapter for ChatterBot|
 |[Django ChatterBot Example](https://github.com/gunthercox/django_chatterbot)|An example django project using ChatterBot|
 |Swissbot|Yet another Kik chatbot|
+|[Pyggy](https://github.com/korymath/Pyggy)|An Artificial Improvisor based on ChatterBot|
