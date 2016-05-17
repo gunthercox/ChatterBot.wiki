@@ -8,21 +8,6 @@ chatbot = ChatBot(
 )
 ```
 
-# Using Multiple IO Adapters
-It is possible to enter any number of io adapters for your bot to use. If multiple adapters are used, then the bot will output responses to all adapters, and will take input from the first adapter passed.
-
-Note the change of parameter from io_adapter to io_adapters.
-
-```python
-bot = ChatBot(
-    "My ChatterBot",
-    io_adapters=[
-        "chatterbot.adapters.io.TerminalAdapter",
-        "chatterbot.adapters.io.JsonAdapter"
-    ]
-)
-```
-
 In this case, the "chatterbot.adapters.io.TerminalAdapter" will take input, and the response will be passed to both adapters.
 
 # Terminal Adapter
