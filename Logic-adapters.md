@@ -1,1 +1,0 @@
-This documentation has been moved to http://chatterbot.readthedocs.io/en/latest/adapters/logic.html
