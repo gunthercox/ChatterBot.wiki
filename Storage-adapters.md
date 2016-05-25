@@ -1,1 +1,0 @@
-Moved to http://chatterbot.readthedocs.io/en/latest/adapters/storage.html
