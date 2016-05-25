@@ -18,7 +18,10 @@ An untrained instance of ChatterBot starts off with no knowledge of how to commu
 
 ```python
 from chatterbot import ChatBot
+from chatterbot.training.trainers import ChatterBotCorpusTrainer
+
 chatbot = ChatBot("Ron Obvious")
+chatbot.set_trainer(ChatterBotCorpusTrainer)
 
 # Train based on the english corpus
 chatbot.train("chatterbot.corpus.english")
