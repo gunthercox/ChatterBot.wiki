@@ -11,3 +11,4 @@ Please add your creation to this list.
 |[Django ChatterBot Example](https://github.com/gunthercox/django_chatterbot)|An example django project using ChatterBot|
 |Swissbot|Yet another Kik chatbot|
 |[Pyggy](https://github.com/korymath/Pyggy)|An Artificial Improvisor based on ChatterBot|
+|[ErdosBot](https://telegram.me/ErdosBot)|Paul Erdos alter ego bot|
