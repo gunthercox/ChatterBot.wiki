@@ -12,6 +12,7 @@ Two functions will need to implemented.
 required_information = {
     
 }
+```
 
 ### Decision trees
 
