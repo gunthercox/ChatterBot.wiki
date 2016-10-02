@@ -8,7 +8,7 @@ Two functions will need to implemented.
 ## Data acquisition setup
 
 ```python
-# This is a programmer defined vale that determines what information the bot will ask the user for.
+# A programmer defined vale that determines what information the bot will ask the user for
 required_information = {
     
 }
