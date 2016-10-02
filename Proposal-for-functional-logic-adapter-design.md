@@ -17,11 +17,11 @@ class CallbackAdapter(LogicAdapter):
 ```
 
 ```python
-callback_adapter_config={
+callback_adapter_config=[
     'trigger': {
         'contains': 'lights',
         'commands': ['on', 'off'],
         'callable': turn_lights_on
     }
-}
+]
 ```
