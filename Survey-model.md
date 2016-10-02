@@ -10,7 +10,12 @@ Two functions will need to implemented.
 ```python
 # A programmer defined vale that determines what information the bot will ask the user for
 required_information = {
-    
+    'movie_title': {
+        'prompt': 'What movie would you like to see?'
+    },
+    'movie_date': {
+        'prompt': 'When would you like to see <movie_title>?'
+    }
 }
 ```
 
