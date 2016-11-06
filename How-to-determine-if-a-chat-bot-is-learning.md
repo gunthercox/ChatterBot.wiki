@@ -1,4 +1,4 @@
-# How do I tell if a chat bot is learning>
+# How do I tell if a chat bot is learning?
 
 This is an interesting question that I was recently asked. In terms of ChatterBot's codebase, the simple way to tell if a bot is learning is to create a new bot, view the data stored in it's database, then have some sort of interaction with the bot, then check the database again to see if new entries were added.
 
