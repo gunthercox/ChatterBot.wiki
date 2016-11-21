@@ -17,15 +17,22 @@ For example, sentences such as:
 
 These two statements have very different text but the same meaning.
 
-## Object models
+## Object model ideas
 
 - Communication: A connection that represents the response relationship between two statemets and holds other meta data.
   - speaker: F-key Persona
   - date: datetime
   - statement: F-key Statement
   - in_response_to: F-key Statement - The parent node
+
 - Conversation
   - statements: A ordered list of Statement objects representing a conversation
+
+- Interaction
+  - input
+    - meta data: {persona, statements, datetime, ...}
+  - output
+    - meta data: {...}
 
 ## References
 
