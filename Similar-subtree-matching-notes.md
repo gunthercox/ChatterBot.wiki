@@ -2,6 +2,7 @@
 
 - The found sequence may have additional strings or strings that are not in the one being searched for.
 - An optimal solution will have the greatest number of strings that have a close match in the original sequence, and the fewest number of extraneous strings added.
+- The last statement in the best matching sequence that gets selected should have possible responses to choose from.
 
 ## Ideas
 
@@ -15,6 +16,16 @@ For example, sentences such as:
 > Try a sample of ice cream at no charge.
 
 These two statements have very different text but the same meaning.
+
+## Object models
+
+- Communication: A connection that represents the response relationship between two statemets and holds other meta data.
+  - speaker: F-key Persona
+  - date: datetime
+  - statement: F-key Statement
+  - in_response_to: F-key Statement - The parent node
+- Conversation
+  - statements: A ordered list of Statement objects representing a conversation
 
 ## References
 
