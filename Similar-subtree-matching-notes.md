@@ -17,6 +17,9 @@ For example, sentences such as:
 
 These two statements have very different text but the same meaning.
 
+1. Get every possible ordered combination of the sequence. This handles the case that an item (or several items) exist in the sequence but do not exist in the graph. We will want to find a match that has the greatest number of matching sequences.
+2. Sort the list of possible ordered combinations by length (longest first). Later, we will be able to stop checking for a match **if** we find a match that has fewer items in the sequence and a lower comparison score than the current one.
+
 ## Object model ideas
 
 - Communication: A connection that represents the response relationship between two statemets and holds other meta data.
