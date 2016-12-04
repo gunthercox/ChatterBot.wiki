@@ -1,0 +1,3 @@
+- Index statements by analyzing n different attributes for each statement
+- Treat the n factors as coordinates in n-dimensional space
+- Search for closest points to find most similar statements
