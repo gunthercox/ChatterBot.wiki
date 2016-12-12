@@ -19,8 +19,14 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
 # JSON schema
 
 
-TODO
-
+```json
+{
+    "conversations": [
+        {"text": "Hello, how are you doing today?"},
+        {"text": "I am doing well, thank you."}
+    ]
+}
+```
 
 # References
 
