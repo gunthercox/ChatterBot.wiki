@@ -22,8 +22,14 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
 ```json
 {
     "conversations": [
-        {"text": "Hello, how are you doing today?"},
-        {"text": "I am doing well, thank you."}
+        [
+            {"text": "Hello, how are you doing today?"},
+            {"text": "I am doing well, thank you."}
+        ],
+        [
+            {"text": "I cannot find my keys."},
+            {"text": "Where was the last place you remember having them?"}
+        ]
     ]
 }
 ```
