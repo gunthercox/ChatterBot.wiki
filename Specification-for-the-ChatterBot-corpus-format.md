@@ -33,6 +33,15 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
     ]
 }
 ```
+* Responses are indicated by consecutive statements in each list.
+
+## Required attributes
+
+- text: The text of each statement
+
+## Optional attributes
+
+- datetime: The datetime that the statement was spoken at.
 
 # References
 
