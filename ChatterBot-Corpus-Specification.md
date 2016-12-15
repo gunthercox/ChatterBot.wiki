@@ -47,6 +47,8 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
 
 # Undecided features
 
+This section lists features, ideas and functionality that is yet to be determined for the structure of the ChatterBot corpus.
+
 ## Support for wildcards
 
 Other existing chat-bot language notations support features such as wildcards in statements. For example, a statement such as "My favorite color is {color}" could be filled in by any valid color.
