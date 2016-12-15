@@ -34,6 +34,7 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
 }
 ```
 * Responses are indicated by consecutive statements in each list.
+* The representation of having responses to the same statement would be done by listing a new conversation for each different response. Essentially, each differing response is a different conversation so the data should respect that separation.
 
 ## Required attributes
 
@@ -43,8 +44,22 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
 
 - datetime: The datetime that the statement was spoken at.
 
+
+# Undecided features
+
+## Support for wildcards
+
+Other existing chat-bot language notations support features such as wildcards in statements. For example, a statement such as "My favorite color is {color}" could be filled in by any valid color.
+
+- Pros: It makes it easy for the developer to teach the chat bot valid formats for a particular statement. 
+- Cons: Different conversations are possible based on the color specified. The color isn't arbitrary. For example, if a person tells the bot" "My favorite color is red.", the bot may reply: "Did you know 27% of people favor the color red?". This response has a dependency that is strictly placed on the color itself.
+  - TODO: Consider the possibility that there is a difference between language structure and response structure and that these are items that are taught independently.
+  - Grammars, learning to build a grammar
+
+
 # References
 
 
 1. https://www.cs.cornell.edu/~cristian/Cornell_Movie-Dialogs_Corpus.html
 2. https://github.com/rkadlec/ubuntu-ranking-dataset-creator
+3. http://www.alicebot.org/aiml/aaa/
