@@ -49,6 +49,12 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
 
 This section lists features, ideas and functionality that is yet to be determined for the structure of the ChatterBot corpus.
 
+## YAML format instead of JSON
+
+The YAML data format is intended to be easily readable which may help avoid syntax errors while also visually representing the data better. As far as I can determine, there are no other YAML formatted data corpora currently being used in other projects.
+
+- http://yaml.org/
+
 ## Support for wildcards
 
 Other existing chat-bot language notations support features such as wildcards in statements. For example, a statement such as "My favorite color is {color}" could be filled in by any valid color.
