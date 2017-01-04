@@ -8,23 +8,17 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
 
 # File extension
 
-- Each corpus file should end with the `.corpus.json` file extension.
+- Each corpus file should end with the `.yml` file extension.
 
 # Data representation schema
 
-```json
-{
-    "conversations": [
-        [
-            {"text": "Hello, how are you doing today?"},
-            {"text": "I am doing well, thank you."}
-        ],
-        [
-            {"text": "I cannot find my keys."},
-            {"text": "Where was the last place you remember having them?"}
-        ]
-    ]
-}
+Serialized dialog data will be represented in [YAML format](http://yaml.org/). YAML is intended to be easily readable which may help avoid syntax errors while also visually representing the data better.
+
+```yaml
+- - text: Hello, how are you doing today?
+  - text: I am doing well, thank you.
+- - text: I cannot find my keys.
+  - text: Where was the last place you remember having them?
 ```
 * Responses are indicated by consecutive statements in each list.
 * The representation of having responses to the same statement would be done by listing a new conversation for each different response. Essentially, each differing response is a different conversation so the data should respect that separation.
@@ -40,12 +34,6 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
 # Undecided features
 
 This section lists features, ideas and functionality that is yet to be determined for the structure of the ChatterBot corpus.
-
-## YAML format instead of JSON
-
-The YAML data format is intended to be easily readable which may help avoid syntax errors while also visually representing the data better. As far as I can determine, there are no other YAML formatted data corpora currently being used in other projects.
-
-- http://yaml.org/
 
 ## Support for wildcards
 
