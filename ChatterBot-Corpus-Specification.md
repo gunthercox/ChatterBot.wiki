@@ -1,23 +1,16 @@
 # Specification status
 
-
 This document is currently a work-in-progress. The specification for the future format of ChatterBot's corpus data files is still in the process of being researched.
-
 
 # Design goals
 
-
 The format for the ChatterBot dialog corpus should be flexible enough that it can accommodate the addition of new fields in the future while remaining backwards compatible with older versions of the corpus that still lack those fields.
-
 
 # File extension
 
-
 - Each corpus file should end with the `.corpus.json` file extension.
 
-
-# JSON schema
-
+# Data representation schema
 
 ```json
 {
@@ -42,8 +35,7 @@ The format for the ChatterBot dialog corpus should be flexible enough that it ca
 
 ## Optional attributes
 
-- datetime: The datetime that the statement was spoken at.
-
+- created_at: The datetime that the statement was spoken at.
 
 # Undecided features
 
@@ -64,9 +56,7 @@ Other existing chat-bot language notations support features such as wildcards in
   - TODO: Consider the possibility that there is a difference between language structure and response structure and that these are items that are taught independently.
   - Grammars, learning to build a grammar
 
-
 # References
-
 
 1. https://www.cs.cornell.edu/~cristian/Cornell_Movie-Dialogs_Corpus.html
 2. https://github.com/rkadlec/ubuntu-ranking-dataset-creator
