@@ -49,3 +49,4 @@ Other existing chat-bot language notations support features such as wildcards in
 1. https://www.cs.cornell.edu/~cristian/Cornell_Movie-Dialogs_Corpus.html
 2. https://github.com/rkadlec/ubuntu-ranking-dataset-creator
 3. http://www.alicebot.org/aiml/aaa/
+4. https://github.com/bwilcox-1234/ChatScript
