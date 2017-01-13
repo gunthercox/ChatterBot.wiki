@@ -51,3 +51,7 @@ I'm in the process of researching more possibilities for valid Turing test quest
   - There is a problem when the intelligence comes from the brilliance of the programmer and not the power of the machine.
   - Emergent order in chaotic systems → Neurons in the brain
   - Test based: That playing a sound causes an activity in x part of the brain.
+
+# Double blind Turing test
+
+This is kind of an interesting topic. This is a scenario where neither tester knows if the other is a robot or if they themselves are a robot. This is a bit of a stretch goal.
