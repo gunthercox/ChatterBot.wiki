@@ -1,16 +1,3 @@
-I would like to allow this program to begin to address the Turing test concept.
-
-A few common ways that users from a study attempted to determine if an entity was a computer or a person included the following:
-- Ask name
-- Ask gender
-- Notice repeated information
-- Ask questions repeatedly to see if different answers are given
-- Try to get the entity to contradict itself
-- Ask math questions
-- Length of time taken to respond
-
-I do not plan to immediately address the last two bullets regarding math and speed. The math questions inherently suggest that the chat bot should get some math problems wrong in order to seem more human. My view on this is that it is more useful to have a bot that is good at math, which could just as easily be a human. Also, the amount of time taken to respond is not critical at this point but could be easily added if needed.
-
 Good sources for Turing test questions:
 - http://greatbird.com/turing/
 - http://britell.com/misc/turing.html
