@@ -8,7 +8,6 @@ Please add your creation to this list.
 |[SAAI](https://github.com/Cyber-Shadow/SAAI)|Experimental Conversation Bot and Personal Assistant|
 |[chatterbot-voice](https://github.com/gunthercox/chatterbot-voice)|A speech recognition and synthesis adapter for ChatterBot|
 |[chatterbot-weather](https://github.com/gunthercox/chatterbot-weather)|A weather logic adapter for ChatterBot|
-|[Django ChatterBot Example](https://github.com/gunthercox/django_chatterbot)|An example django project using ChatterBot|
 |Swissbot|Yet another Kik chatbot|
 |[Pyggy](https://github.com/korymath/Pyggy)|An Artificial Improvisor based on ChatterBot|
 |[ErdosBot](https://telegram.me/ErdosBot)|Paul Erdos alter ego bot|
