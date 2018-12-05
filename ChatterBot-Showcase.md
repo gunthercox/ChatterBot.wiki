@@ -12,3 +12,4 @@ Please add your creation to this list.
 |[Pyggy](https://github.com/korymath/Pyggy)|An Artificial Improvisor based on ChatterBot|
 |[ErdosBot](https://telegram.me/ErdosBot)|Paul Erdos alter ego bot|
 |[PySimpleGUI](https://github.com/MikeTheWatchGuy/PySimpleGUI)|Easy to use GUI. See sample app for ChatterBot GUI front-end |
+|[Django Heroku Example](https://github.com/vkosuri/chatterbot-live-example)|:blue_book: Notes to deploy chatterbot on Heroku cloud :cloud: |
